@@ -1,9 +1,8 @@
 # macOS
 .DS_Store
 
-# Project
-TEST_PLAN.md
-TEST_RESULTS.md
+# Tests
+tests/
 
 # Xcode
 ## User settings
@@ -32,6 +31,3 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
-
-# Test results
-tests/results/
