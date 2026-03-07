@@ -25,7 +25,6 @@ These are **opinionated, generative** skills — not audit checklists. They push
 **Intentionally excluded:**
 
 - No implementation code (use platform SDK docs for SwiftUI/UIKit/Compose APIs)
-- No performance profiling or CI/CD guidance
 - No cross-platform frameworks (React Native, Flutter)
 
 ## Coverage
