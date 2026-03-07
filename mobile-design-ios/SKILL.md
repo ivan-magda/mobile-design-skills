@@ -1,6 +1,6 @@
 ---
 name: mobile-design-ios
-description: Design distinctive, platform-native iOS app interfaces using iOS 26's Liquid Glass design language. Use this skill when the user asks to build iOS screens, SwiftUI views, UIKit layouts, mobile components, or any iOS app UI. Generates designs that feel intentionally crafted for the platform — not generic template apps with stock navigation and default styling. Also use when styling, redesigning, or beautifying any iOS interface.
+description: Use when the user asks to build iOS screens, SwiftUI views, UIKit layouts, mobile components, or any iOS app UI. Also use when styling, redesigning, or beautifying any iOS interface. Covers iOS 26 Liquid Glass design language, hierarchy, motion, and platform-native patterns.
 ---
 
 This skill guides creation of iOS interfaces that feel genuinely designed for the platform — avoiding the generic "template app" aesthetic that plagues AI-generated mobile UI. Every design decision should demonstrate understanding of iOS 26's Liquid Glass design language and the principles that separate professional apps from amateur ones.

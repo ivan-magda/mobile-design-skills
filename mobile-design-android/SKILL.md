@@ -1,6 +1,6 @@
 ---
 name: mobile-design-android
-description: Design distinctive, platform-native Android app interfaces using Material 3 Expressive for Android 16. Use this skill when the user asks to build Android screens, Jetpack Compose layouts, Material components, or any Android app UI. Generates designs that feel intentionally crafted for the platform — not generic template apps with stock Material defaults. Also use when styling, redesigning, or beautifying any Android interface.
+description: Use when the user asks to build Android screens, Jetpack Compose layouts, Material components, or any Android app UI. Also use when styling, redesigning, or beautifying any Android interface. Covers Material 3 Expressive for Android 16, spring motion, shape variety, and platform-native patterns.
 ---
 
 This skill guides creation of Android interfaces that feel genuinely designed for the platform — avoiding the generic "Material template" aesthetic that plagues AI-generated mobile UI. Every design decision should demonstrate understanding of Material 3 Expressive and the principles that separate professional apps from amateur ones.
