@@ -1,7 +1,5 @@
 # Mobile Design Skills
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
 AI agent skills for designing platform-native mobile interfaces that don't look AI-generated. Two skills covering the latest design languages for both major platforms:
 
 - **iOS** — Liquid Glass (iOS 26)
@@ -29,23 +27,6 @@ These are **opinionated, generative** skills — not audit checklists. They push
 - No implementation code (use platform SDK docs for SwiftUI/UIKit/Compose APIs)
 - No performance profiling or CI/CD guidance
 - No cross-platform frameworks (React Native, Flutter)
-
-## Structure
-
-```
-mobile-design-skills/
-├── .claude-plugin/
-│   ├── plugin.json       # Claude Code plugin manifest
-│   └── marketplace.json  # Claude Code marketplace catalog
-├── mobile-design-ios/
-│   └── SKILL.md          # iOS 26 Liquid Glass design skill
-├── mobile-design-android/
-│   └── SKILL.md          # Android 16 M3 Expressive design skill
-├── AGENTS.md             # AI agent onboarding
-├── CLAUDE.md             # Symlink → AGENTS.md
-├── README.md             # You are here
-└── LICENSE
-```
 
 ## Coverage
 
