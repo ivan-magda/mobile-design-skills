@@ -1,2 +1,37 @@
-
+# macOS
 .DS_Store
+
+# Project
+TEST_PLAN.md
+TEST_RESULTS.md
+
+# Xcode
+## User settings
+xcuserdata/
+
+## Obj-C/Swift specific
+*.hmap
+
+## App packaging
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# .swiftpm
+.build/
+
+# Carthage/Checkouts
+Carthage/Build/
+
+# https://docs.fastlane.tools/best-practices/source-control/#source-control
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Test results
+tests/results/
