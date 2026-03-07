@@ -1,0 +1,31 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mobile-design-skills",
+  "owner": {
+    "name": "Ivan Magda"
+  },
+  "plugins": [
+    {
+      "name": "mobile-design-skills",
+      "description": "Mobile design skills for iOS Liquid Glass and Android Material 3 Expressive interfaces.",
+      "source": "./",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ivan Magda"
+      },
+      "license": "MIT",
+      "category": "design",
+      "keywords": [
+        "mobile",
+        "design",
+        "ios",
+        "android",
+        "swiftui",
+        "uikit",
+        "jetpack-compose",
+        "liquid-glass",
+        "material-3-expressive"
+      ]
+    }
+  ]
+}
