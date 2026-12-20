@@ -11,7 +11,7 @@
       "description": "Mobile design skills for iOS Liquid Glass and Android Material 3 Expressive interfaces that don't look AI-generated.",
       "source": "./plugin",
       "skills": ["./skills/mobile-design-ios", "./skills/mobile-design-android"],
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Ivan Magda"
       },
