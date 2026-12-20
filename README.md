@@ -1,6 +1,6 @@
 # Mobile Design Skills
 
-AI agent skills for designing platform-native iOS and Android interfaces that don't look AI-generated.
+Mobile design skills for iOS Liquid Glass and Android Material 3 Expressive interfaces that don't look AI-generated.
 
 ## Table of Contents
 
