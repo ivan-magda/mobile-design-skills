@@ -9,6 +9,8 @@ AI agent skills for designing platform-native iOS and Android interfaces that do
 - [Features](#features)
 - [Installation](#installation)
 - [Usage](#usage)
+- [Troubleshooting](#troubleshooting)
+- [Support](#support)
 - [Project Structure](#project-structure)
 - [Contributing](#contributing)
 - [License](#license)
@@ -96,8 +98,6 @@ Upload [the iOS SKILL.md](plugin/skills/mobile-design-ios/SKILL.md) or [the Andr
 2. Copy or symlink one or both folders from `plugin/skills/` into your tool’s skills directory.
 3. Ask your AI tool to use the skill for mobile design tasks.
 
-If you linked a skill directly from an older clone, update the symlink target from `<repo>/mobile-design-ios` to `<repo>/plugin/skills/mobile-design-ios`, or use the corresponding `mobile-design-android` path.
-
 Where to save skills for common tools:
 
 - **Codex:** [Where to save skills](https://developers.openai.com/codex/skills/#where-to-save-skills)
@@ -112,9 +112,23 @@ Once a skill is installed, reference it in your prompt. The agent loads `SKILL.m
 
 > Use the mobile design android skill and design a food delivery home screen
 
+> On my iPhone, the labels next to switches get cut off at the largest Dynamic Type size. Use `mobile-design-ios` to redesign those settings rows so the full labels fit.
+
 The `description` field in each skill's front matter also lets supporting agents trigger it automatically when you ask to build, style, or redesign an iOS or Android interface.
 
 To confirm a skill is active, check that the agent references the Design Thinking section and the platform-specific guidelines from `SKILL.md` before producing a UI.
+
+## Troubleshooting
+
+**My agent can't find a skill.** If you used `npx skills add`, run `npx skills list` in your project or `npx skills list -g` for a global install. Check the agents listed under `mobile-design-ios` or `mobile-design-android`. If your agent is missing, [run the installer](#installation) and select it.
+
+**I can't see the skills in Claude Code.** If you installed the plugin, run `claude plugin details mobile-design-skills` in your terminal. Look for both skills under **Component inventory**. If you see both, restart Claude Code and try an [example prompt](#usage). If the plugin is missing, follow the [Claude Code installation steps](#option-b-claude-code-plugin).
+
+**My manual symlink broke after a pull.** Repoint it to `<repo>/plugin/skills/mobile-design-ios` or `<repo>/plugin/skills/mobile-design-android`. Replace `<repo>` with the path to your clone.
+
+## Support
+
+[Search GitHub Issues](https://github.com/ivan-magda/mobile-design-skills/issues) or [open a new issue](https://github.com/ivan-magda/mobile-design-skills/issues/new). Include your tool and version, how you installed the skill, and the command or prompt you tried. Describe what you expected and what happened.
 
 ## Project Structure
 
