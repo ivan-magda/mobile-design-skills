@@ -4,45 +4,14 @@ AI agent skills for designing platform-native iOS and Android interfaces that do
 
 ## Table of Contents
 
+- [Installation](#installation)
 - [Background](#background)
 - [Philosophy](#philosophy)
 - [Features](#features)
-- [Installation](#installation)
 - [Usage](#usage)
 - [Project Structure](#project-structure)
 - [Contributing](#contributing)
 - [License](#license)
-
-## Background
-
-AI coding assistants tend to produce generic mobile UIs: stock navigation, default colors, uniform shapes, no thought given to motion. These two skills push the output from "template app" toward "intentionally designed" by teaching agents the current platform design languages and the specific anti-patterns that mark amateur work.
-
-One skill covers iOS 26 Liquid Glass. The other covers Android 16 Material 3 Expressive. Both follow the [Agent Skills open format](https://agentskills.io/home), so they work with [Claude](https://claude.ai), [Cursor](https://cursor.com), [Copilot](https://github.com/features/copilot), [Codex](https://openai.com/codex), and any assistant that supports it.
-
-## Philosophy
-
-These are opinionated, generative skills, not audit checklists. They push agents toward bold, intentional design choices the way [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) does for web.
-
-What they cover:
-
-- Platform-specific design language (Liquid Glass, M3 Expressive)
-- Visual hierarchy, typography, color, shape, and motion guidelines
-- Accessibility requirements baked into the design decisions
-- Anti-patterns that produce generic "AI slop" on each platform
-
-What they leave out on purpose:
-
-- Implementation code (use platform SDK docs for SwiftUI, UIKit, and Compose APIs)
-- Cross-platform frameworks like React Native and Flutter
-
-## Features
-
-| Skill                   | Platform   | Design Language | Key Topics                                                                                                                                                                                           |
-| ----------------------- | ---------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `mobile-design-ios`     | iOS 26     | Liquid Glass    | Two-layer hierarchy, glass variants, GlassEffectContainer, SF Symbols 7, materialize/morph motion, haptics, concentric geometry, scroll-edge effects, sidebar/sheet patterns                         |
-| `mobile-design-android` | Android 16 | M3 Expressive   | Spring-based motion (spatial vs effects), 35 shapes with morphing, 48 color roles, 30 typography styles, ButtonGroup/FABMenu/Toolbar, dynamic color, edge-to-edge, predictive back, adaptive layouts |
-
-Each skill includes a Design Thinking section that forces a clear direction before any UI is generated, detailed platform guidelines, inline accessibility requirements, and an explicit list of the anti-patterns that mark AI-generated work on that platform.
 
 ## Installation
 
@@ -101,6 +70,37 @@ Where to save skills for common tools:
 - **Codex:** [Where to save skills](https://developers.openai.com/codex/skills/#where-to-save-skills)
 - **Claude:** [Using Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview#using-skills)
 - **Cursor:** [Enabling Skills](https://cursor.com/docs/context/skills#enabling-skills)
+
+## Background
+
+AI coding assistants tend to produce generic mobile UIs: stock navigation, default colors, uniform shapes, no thought given to motion. These two skills push the output from "template app" toward "intentionally designed" by teaching agents the current platform design languages and the specific anti-patterns that mark amateur work.
+
+One skill covers iOS 26 Liquid Glass. The other covers Android 16 Material 3 Expressive. Both follow the [Agent Skills open format](https://agentskills.io/home), so they work with [Claude](https://claude.ai), [Cursor](https://cursor.com), [Copilot](https://github.com/features/copilot), [Codex](https://openai.com/codex), and any assistant that supports it.
+
+## Philosophy
+
+These are opinionated, generative skills, not audit checklists. They push agents toward bold, intentional design choices the way [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) does for web.
+
+What they cover:
+
+- Platform-specific design language (Liquid Glass, M3 Expressive)
+- Visual hierarchy, typography, color, shape, and motion guidelines
+- Accessibility requirements baked into the design decisions
+- Anti-patterns that produce generic "AI slop" on each platform
+
+What they leave out on purpose:
+
+- Implementation code (use platform SDK docs for SwiftUI, UIKit, and Compose APIs)
+- Cross-platform frameworks like React Native and Flutter
+
+## Features
+
+| Skill                   | Platform   | Design Language | Key Topics                                                                                                                                                                                           |
+| ----------------------- | ---------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `mobile-design-ios`     | iOS 26     | Liquid Glass    | Two-layer hierarchy, glass variants, GlassEffectContainer, SF Symbols 7, materialize/morph motion, haptics, concentric geometry, scroll-edge effects, sidebar/sheet patterns                         |
+| `mobile-design-android` | Android 16 | M3 Expressive   | Spring-based motion (spatial vs effects), 35 shapes with morphing, 48 color roles, 30 typography styles, ButtonGroup/FABMenu/Toolbar, dynamic color, edge-to-edge, predictive back, adaptive layouts |
+
+Each skill includes a Design Thinking section that forces a clear direction before any UI is generated, detailed platform guidelines, inline accessibility requirements, and an explicit list of the anti-patterns that mark AI-generated work on that platform.
 
 ## Usage
 
