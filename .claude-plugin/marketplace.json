@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "mobile-design-skills",
-      "description": "Mobile design skills for iOS Liquid Glass and Android Material 3 Expressive interfaces.",
+      "description": "AI agent skills for designing platform-native iOS and Android interfaces that don't look AI-generated.",
       "source": "./plugin",
       "skills": ["./skills/mobile-design-ios", "./skills/mobile-design-android"],
       "version": "1.0.2",
