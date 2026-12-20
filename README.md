@@ -1,6 +1,6 @@
 # Mobile Design Skills
 
-AI agent skills for designing platform-native iOS and Android interfaces that don't look AI-generated.
+Mobile design skills for iOS Liquid Glass and Android Material 3 Expressive interfaces that don't look AI-generated.
 
 ## Table of Contents
 
@@ -9,6 +9,8 @@ AI agent skills for designing platform-native iOS and Android interfaces that do
 - [Features](#features)
 - [Installation](#installation)
 - [Usage](#usage)
+- [Troubleshooting](#troubleshooting)
+- [Support](#support)
 - [Project Structure](#project-structure)
 - [Contributing](#contributing)
 - [License](#license)
@@ -88,12 +90,12 @@ To provide the skills to everyone working in a repository, configure `.claude/se
 
 ### Option C: Claude Projects
 
-Upload the `SKILL.md` file for your target platform to a Claude Project's knowledge base.
+Upload [the iOS SKILL.md](plugin/skills/mobile-design-ios/SKILL.md) or [the Android SKILL.md](plugin/skills/mobile-design-android/SKILL.md) to a Claude Project's knowledge base.
 
 ### Option D: Manual install
 
 1. Clone this repository.
-2. Install or symlink the skill folder(s) following your tool's skill installation docs.
+2. Copy or symlink one or both folders from `plugin/skills/` into your tool’s skills directory.
 3. Ask your AI tool to use the skill for mobile design tasks.
 
 Where to save skills for common tools:
@@ -110,20 +112,38 @@ Once a skill is installed, reference it in your prompt. The agent loads `SKILL.m
 
 > Use the mobile design android skill and design a food delivery home screen
 
+> On my iPhone, the labels next to switches get cut off at the largest Dynamic Type size. Use `mobile-design-ios` to redesign those settings rows so the full labels fit.
+
 The `description` field in each skill's front matter also lets supporting agents trigger it automatically when you ask to build, style, or redesign an iOS or Android interface.
 
 To confirm a skill is active, check that the agent references the Design Thinking section and the platform-specific guidelines from `SKILL.md` before producing a UI.
+
+## Troubleshooting
+
+**My agent can't find a skill.** If you used `npx skills add`, run `npx skills list` in your project or `npx skills list -g` for a global install. Check the agents listed under `mobile-design-ios` or `mobile-design-android`. If your agent is missing, [run the installer](#installation) and select it.
+
+**I can't see the skills in Claude Code.** If you installed the plugin, run `claude plugin details mobile-design-skills` in your terminal. Look for both skills under **Component inventory**. If you see both, restart Claude Code and try an [example prompt](#usage). If the plugin is missing, follow the [Claude Code installation steps](#option-b-claude-code-plugin).
+
+**My manual symlink broke after a pull.** Repoint it to `<repo>/plugin/skills/mobile-design-ios` or `<repo>/plugin/skills/mobile-design-android`. Replace `<repo>` with the path to your clone.
+
+## Support
+
+[Search GitHub Issues](https://github.com/ivan-magda/mobile-design-skills/issues) or [open a new issue](https://github.com/ivan-magda/mobile-design-skills/issues/new). Include your tool and version, how you installed the skill, and the command or prompt you tried. Describe what you expected and what happened.
 
 ## Project Structure
 
 ```
 .claude-plugin/
-  plugin.json          Claude Code plugin manifest
   marketplace.json     Claude Code marketplace catalog
-mobile-design-ios/
-  SKILL.md             iOS 26 Liquid Glass (SwiftUI, UIKit)
-mobile-design-android/
-  SKILL.md             Android 16 M3 Expressive (Jetpack Compose)
+plugin/
+  .claude-plugin/
+    plugin.json        Claude Code plugin manifest
+    icon.png           Plugin icon
+  skills/
+    mobile-design-ios/
+      SKILL.md         iOS 26 Liquid Glass (SwiftUI, UIKit)
+    mobile-design-android/
+      SKILL.md         Android 16 Material 3 Expressive (Jetpack Compose)
 AGENTS.md              Repo-level agent onboarding
 CLAUDE.md              Symlink to AGENTS.md
 README.md

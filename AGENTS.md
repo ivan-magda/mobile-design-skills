@@ -10,17 +10,32 @@ CLAUDE.md -> AGENTS.md                 ← symlink for Claude Code compatibility
 README.md                              ← human-facing documentation
 LICENSE
 .claude-plugin/
-  plugin.json                          ← Claude Code plugin manifest
   marketplace.json                     ← Claude Code marketplace catalog
-mobile-design-ios/
-  SKILL.md                             ← iOS design skill (Liquid Glass, SwiftUI, UIKit)
-mobile-design-android/
-  SKILL.md                             ← Android design skill (M3 Expressive, Jetpack Compose)
+plugin/
+  .claude-plugin/
+    plugin.json                        ← Claude Code plugin manifest
+    icon.png                           ← Claude Directory icon
+  skills/
+    mobile-design-ios/
+      SKILL.md                         ← iOS design skill (Liquid Glass, SwiftUI, UIKit)
+    mobile-design-android/
+      SKILL.md                         ← Android design skill (M3 Expressive, Jetpack Compose)
 ```
 
 ## How to Use
 
 Each `SKILL.md` is self-contained with no external references directory. Pick the skill matching your target platform:
 
-- **`mobile-design-ios/SKILL.md`** — iOS 26 Liquid Glass design language, SwiftUI and UIKit patterns
-- **`mobile-design-android/SKILL.md`** — Android 16 Material 3 Expressive, Jetpack Compose patterns
+- **`plugin/skills/mobile-design-ios/SKILL.md`** — iOS 26 Liquid Glass design language, SwiftUI and UIKit patterns
+- **`plugin/skills/mobile-design-android/SKILL.md`** — Android 16 Material 3 Expressive, Jetpack Compose patterns
+
+## Plugin validation
+
+The marketplace points to `./plugin`. Use `plugin` as the plugin path in Claude Directory. Keep repository instructions and tests outside this folder.
+
+Run both checks from the repository root.
+
+```bash
+claude plugin validate --strict .
+claude plugin validate --profile directory --strict ./plugin
+```
