@@ -1,6 +1,6 @@
 {
   "name": "mobile-design-skills",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Mobile design skills for iOS Liquid Glass and Android Material 3 Expressive interfaces.",
   "author": {
     "name": "Ivan Magda"
@@ -17,6 +17,5 @@
     "jetpack-compose",
     "liquid-glass",
     "material-3-expressive"
-  ],
-  "skills": ["./mobile-design-ios", "./mobile-design-android"]
+  ]
 }

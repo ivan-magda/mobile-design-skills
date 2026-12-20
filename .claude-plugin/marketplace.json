@@ -1,6 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "mobile-design-skills",
+  "description": "Design skills for native iOS and Android apps.",
   "owner": {
     "name": "Ivan Magda"
   },
@@ -8,8 +9,9 @@
     {
       "name": "mobile-design-skills",
       "description": "Mobile design skills for iOS Liquid Glass and Android Material 3 Expressive interfaces.",
-      "source": "./",
-      "version": "1.0.1",
+      "source": "./plugin",
+      "skills": ["./skills/mobile-design-ios", "./skills/mobile-design-android"],
+      "version": "1.0.2",
       "author": {
         "name": "Ivan Magda"
       },

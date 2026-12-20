@@ -88,13 +88,15 @@ To provide the skills to everyone working in a repository, configure `.claude/se
 
 ### Option C: Claude Projects
 
-Upload the `SKILL.md` file for your target platform to a Claude Project's knowledge base.
+Upload [the iOS SKILL.md](plugin/skills/mobile-design-ios/SKILL.md) or [the Android SKILL.md](plugin/skills/mobile-design-android/SKILL.md) to a Claude Project's knowledge base.
 
 ### Option D: Manual install
 
 1. Clone this repository.
-2. Install or symlink the skill folder(s) following your tool's skill installation docs.
+2. Copy or symlink one or both folders from `plugin/skills/` into your tool’s skills directory.
 3. Ask your AI tool to use the skill for mobile design tasks.
+
+If you linked a skill directly from an older clone, update the symlink target from `<repo>/mobile-design-ios` to `<repo>/plugin/skills/mobile-design-ios`, or use the corresponding `mobile-design-android` path.
 
 Where to save skills for common tools:
 
@@ -118,12 +120,16 @@ To confirm a skill is active, check that the agent references the Design Thinkin
 
 ```
 .claude-plugin/
-  plugin.json          Claude Code plugin manifest
   marketplace.json     Claude Code marketplace catalog
-mobile-design-ios/
-  SKILL.md             iOS 26 Liquid Glass (SwiftUI, UIKit)
-mobile-design-android/
-  SKILL.md             Android 16 M3 Expressive (Jetpack Compose)
+plugin/
+  .claude-plugin/
+    plugin.json        Claude Code plugin manifest
+    icon.png           Plugin icon
+  skills/
+    mobile-design-ios/
+      SKILL.md         iOS 26 Liquid Glass (SwiftUI, UIKit)
+    mobile-design-android/
+      SKILL.md         Android 16 Material 3 Expressive (Jetpack Compose)
 AGENTS.md              Repo-level agent onboarding
 CLAUDE.md              Symlink to AGENTS.md
 README.md
