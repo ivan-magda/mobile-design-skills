@@ -8,6 +8,7 @@ This repository contains two opinionated mobile design skills — one for **iOS 
 AGENTS.md                              ← you are here (repo-level agent onboarding)
 CLAUDE.md -> AGENTS.md                 ← symlink for Claude Code compatibility
 README.md                              ← human-facing documentation
+RELEASING.md                           ← maintainer release guide
 LICENSE
 .claude-plugin/
   marketplace.json                     ← Claude Code marketplace catalog
@@ -39,3 +40,7 @@ Run both checks from the repository root.
 claude plugin validate --strict .
 claude plugin validate --profile directory --strict ./plugin
 ```
+
+## Releases
+
+Follow [RELEASING.md](RELEASING.md) for version bumps, signed Git tags and GitHub Releases. Keep the plugin and marketplace versions in sync.
